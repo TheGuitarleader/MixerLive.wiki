@@ -1,0 +1,3 @@
+## Is this safe to run on my computer?
+
+Yes, it is completely safe. First of all, GitHub’s terms of service is very clear that: "You must not transmit any worms or viruses or any code of a destructive nature." Also, the app is designed so that if something occurs that could potentially harm your computer the app will simply close. Also as a hobbyist programmer, I’m not a verified publisher to Microsoft. This means that Windows Security flags all my applications as potentially dangerous. 
