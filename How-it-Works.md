@@ -1,11 +1,3 @@
-## Intro
+## The System
 
-MixerLive is an app that connects to a specific [Mixer](https://mixer.com/) channel with a channel id through what is called [constellation](https://dev.mixer.com/reference/constellation/introduction). When the specific channel goes live, the app will gather the most recent information through the [Mixer](https://mixer.com/) API and send an embedded message to the channel of your choice in your Discord server through the bot of your choice.
-
-## Bugs
-
-If you have a problem please visit the [Troubleshooting](https://github.com/TheGuitarleader/MixerLive/wiki/Troubleshooting) page for common fixes. If your problem still occurs the bottom will tell you how to submit an issue.
-
-## Feature Requests
-
-I accept all feature requests. To enter a feature request head over to https://github.com/TheGuitarleader/MixerLive/issues and enter a new issue. I'll mark it as a feature request and keep you updated when we make progress.
+So you wanna know how it works. Insert the cracking fingers emoji because I’m about to get nerdy. MixerLive works by connecting to [Mixer](https://mixer.com/)’s WebSocket based service called constellation]https://dev.mixer.com/reference/constellation/introduction). The most used feature of [constellation](https://dev.mixer.com/reference/constellation/introduction) is called liveloading. Liveloading is an event system integrated into [Mixer](https://mixer.com/) where the client (MixerLive) can receive model updates when a user follows, receives sparks, updates channel info, etc. You might be asking, “What’s the benefit of using MixerLive if I could simply use Webhooks?” That is correct that Webhooks would also work but are slow and can take hours to post a stream announcement. The benefit of using [constellation](https://dev.mixer.com/reference/constellation/introduction) is that it is real-time updates. When you hit start streaming before OBS or Streamlabs even starts to broadcast your stream MixerLive will receive the event update, then pull the most recent information off your channel and send it to your Discord server. 
