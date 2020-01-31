@@ -50,4 +50,16 @@ MixerLive live requires a Mixer and Discord account along with either server own
     "discordChannelId":"<Id of the channel you want live messages to go to>",
 }
 ```
-9. Lastly we need the ID of the Mixer channel so we can request events. Go to 'https://mixer.com/api/v1/channels/<Your Channel Name>?fields=id'. Copy the ID
+9. Lastly we need the ID of the Mixer channel so we can request events. Go to 'https://mixer.com/api/v1/channels/<Your Channel Name>?fields=id'. Copy the ID `{"id":"<Copy this>"}`. Then add the following.
+```
+{
+    "prefix":"<Bot prefix for testing bot connectivity>",
+    "token":"<Token of your Discord bot>",
+    "discordChannelId":"<Id of the channel you want live messages to go to>",
+    "mixerChannelId":"<Channel id of your Mixer channel>"
+}
+```
+
+## Not working?
+
+Head on over to the [Troubleshooting](https://github.com/TheGuitarleader/MixerLive/wiki/Troubleshooting) to find out why MixerLive it's working.
